@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Cascos Halo</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>TIENDA DE CASCOS HALO</h1>
+        <p>Cascos legendarios del universo Halo</p>
+        <div class="user-info">
+            <span id="userName"></span>
+            <button id="logoutBtn">Cerrar Sesión</button>
+            <button id="addCascoBtn">Agregar Casco</button>
+        </div>
+    </header>
+
+    <main>
+        <div id="cascos-container" class="cascos-grid"></div>
+        <div class="especial-section">
+            <h2>ESPECIAL</h2>
+            <div class="spartan-completo">
+                <img src="https://i.imgur.com/i5noOCm.jpeg" alt="Armadura Completa">
+                <h3>ARMADURA COMPLETA</h3>
+                <p class="descripcion-spartan">Spartan 3 [Traje completo] | Casco: Granadero UA/FC | Visor: Negro | Hombro Izquierdo: Francotirador | Hombro Derecho: MJOLNIR Mk. V | Pecho: Táctica/Patrulla (R) | Muñeca: UA/BRAZAL | Utilidad: Prederteminada | Rodilleras: Granadero | Efecto de armadura: Eterna | Recubrimiento: Blanco Estándar con detalles Verdes</p>
+                <p class="precio">$175.000</p>
+                <p class="stock">Stock disponible: 1</p>
+            </div>
+        </div>
+    </main>
+
+    <div id="modalAgregar" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>AGREGAR NUEVO CASCO</h2>
+            <form id="formAgregar">
+                <input type="text" id="nombre" placeholder="Nombre del casco" required>
+                <input type="number" id="precio" placeholder="Precio" required>
+                <textarea id="descripcion" placeholder="Descripción" required></textarea>
+                <input type="text" id="imagen" placeholder="URL de la imagen" required>
+                <input type="number" id="stock" placeholder="Stock" required>
+                <button type="submit">GUARDAR</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
